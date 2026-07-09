@@ -1,1 +1,1 @@
-https://share.streamlit.io/
+https://linear-regression-qry6cszvupevcbnorcyfwf.streamlit.app/
